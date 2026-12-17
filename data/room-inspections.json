@@ -1,0 +1,88 @@
+[
+  {
+    "id": "rick599325",
+    "unitId": "u101",
+    "building": "A",
+    "frequency": "daily",
+    "status": "completed",
+    "items": [
+      {
+        "id": "rick599325-plumbing",
+        "department": "Plumbing",
+        "status": "pass",
+        "notes": "",
+        "photos": [],
+        "inspectedBy": "Amina Al-Farsi",
+        "inspectedAt": "2026-08-26T07:50:52.323Z"
+      },
+      {
+        "id": "rick599325-electrical",
+        "department": "Electrical",
+        "status": "pass",
+        "notes": "",
+        "photos": [],
+        "inspectedBy": "Amina Al-Farsi",
+        "inspectedAt": "2026-08-26T07:50:53.029Z"
+      },
+      {
+        "id": "rick599325-hvac",
+        "department": "HVAC",
+        "status": "pass",
+        "notes": "",
+        "photos": [],
+        "inspectedBy": "Amina Al-Farsi",
+        "inspectedAt": "2026-08-26T07:50:53.936Z"
+      },
+      {
+        "id": "rick599325-security",
+        "department": "Security",
+        "status": "pass",
+        "notes": "",
+        "photos": [],
+        "inspectedBy": "Amina Al-Farsi",
+        "inspectedAt": "2026-08-26T07:50:50.721Z"
+      },
+      {
+        "id": "rick599325-cleaning",
+        "department": "Cleaning",
+        "status": "pass",
+        "notes": "",
+        "photos": [],
+        "inspectedBy": "Amina Al-Farsi",
+        "inspectedAt": "2026-08-26T07:50:49.436Z"
+      },
+      {
+        "id": "rick599325-landscaping",
+        "department": "Landscaping",
+        "status": "pass",
+        "notes": "",
+        "photos": [],
+        "inspectedBy": "Amina Al-Farsi",
+        "inspectedAt": "2026-08-26T07:50:48.676Z"
+      },
+      {
+        "id": "rick599325-general-maintenance",
+        "department": "General Maintenance",
+        "status": "pass",
+        "notes": "",
+        "photos": [],
+        "inspectedBy": "Amina Al-Farsi",
+        "inspectedAt": "2026-08-26T07:50:46.021Z"
+      },
+      {
+        "id": "rick599325-it",
+        "department": "IT",
+        "status": "pass",
+        "notes": "",
+        "photos": [],
+        "inspectedBy": "Amina Al-Farsi",
+        "inspectedAt": "2026-08-26T07:50:47.817Z"
+      }
+    ],
+    "notes": "",
+    "photos": [],
+    "createdBy": "Amina Al-Farsi",
+    "createdAt": "2026-08-26T07:49:01.365Z",
+    "completedAt": "2026-08-26T07:50:53.936Z"
+  }
+]

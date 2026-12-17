@@ -1,0 +1,86 @@
+[
+  {
+    "id": "r1",
+    "firstName": "Alice",
+    "lastName": "Johnson",
+    "email": "alice.johnson@example.com",
+    "unitId": "u101",
+    "phone": "+1-555-0101",
+    "emergencyContact": {
+      "name": "Bob Johnson",
+      "phone": "+1-555-9999"
+    },
+    "balance": 1250,
+    "photo": "/uploads/resident-3eea2a2f.jpg"
+  },
+  {
+    "id": "r2",
+    "firstName": "Carlos",
+    "lastName": "Mendoza",
+    "email": "carlos.mendoza@example.com",
+    "unitId": "u102",
+    "phone": "+1-555-0456",
+    "emergencyContact": {
+      "name": "Laura Mendoza",
+      "phone": "+1-555-8888"
+    },
+    "balance": -300,
+    "photo": null
+  },
+  {
+    "id": "r3",
+    "firstName": "Priya",
+    "lastName": "Sharma",
+    "email": "priya.sharma@example.com",
+    "unitId": "u104",
+    "phone": "+1-555-0789",
+    "emergencyContact": {
+      "name": "Arjun Sharma",
+      "phone": "+1-555-7777"
+    },
+    "balance": 0,
+    "photo": null
+  },
+  {
+    "id": "r4",
+    "firstName": "David",
+    "lastName": "Chen",
+    "email": "david.chen@example.com",
+    "unitId": "u105",
+    "phone": "+1-555-0111",
+    "emergencyContact": {
+      "name": "Mei Chen",
+      "phone": "+1-555-6666"
+    },
+    "balance": 800,
+    "photo": null
+  },
+  {
+    "id": "r5",
+    "firstName": "Sofia",
+    "lastName": "Rossi",
+    "email": "sofia.rossi@example.com",
+    "unitId": "u107",
+    "phone": "+1-555-0222",
+    "emergencyContact": {
+      "name": "Marco Rossi",
+      "phone": "+1-555-5555"
+    },
+    "balance": 0,
+    "photo": null
+  },
+  {
+    "id": "r6",
+    "firstName": "James",
+    "lastName": "Wilson",
+    "email": "james.wilson@example.com",
+    "unitId": "u108",
+    "phone": "+1-555-0333",
+    "emergencyContact": {
+      "name": "Emma Wilson",
+      "phone": "+1-555-4444"
+    },
+    "balance": 450,
+    "photo": null
+  }
+]

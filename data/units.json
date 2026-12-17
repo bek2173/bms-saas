@@ -1,0 +1,66 @@
+[
+  {
+    "id": "u101",
+    "building": "A",
+    "floor": 1,
+    "number": "101",
+    "type": "1B",
+    "squareMeters": 55
+  },
+  {
+    "id": "u102",
+    "building": "A",
+    "floor": 2,
+    "number": "102",
+    "type": "2B",
+    "squareMeters": 70
+  },
+  {
+    "id": "u103",
+    "building": "A",
+    "floor": 3,
+    "number": "103",
+    "type": "1B",
+    "squareMeters": 52
+  },
+  {
+    "id": "u104",
+    "building": "A",
+    "floor": 4,
+    "number": "104",
+    "type": "2B",
+    "squareMeters": 75
+  },
+  {
+    "id": "u105",
+    "building": "B",
+    "floor": 1,
+    "number": "105",
+    "type": "1B",
+    "squareMeters": 58
+  },
+  {
+    "id": "u106",
+    "building": "B",
+    "floor": 2,
+    "number": "106",
+    "type": "3B",
+    "squareMeters": 95
+  },
+  {
+    "id": "u107",
+    "building": "B",
+    "floor": 3,
+    "number": "107",
+    "type": "2B",
+    "squareMeters": 72
+  },
+  {
+    "id": "u108",
+    "building": "B",
+    "floor": 4,
+    "number": "108",
+    "type": "1B",
+    "squareMeters": 50
+  }
+]

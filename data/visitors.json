@@ -1,0 +1,42 @@
+[
+  {
+    "id": "v1",
+    "visitorName": "John Smith",
+    "unitId": "u101",
+    "checkIn": "2025-09-05T09:15:00Z",
+    "checkOut": "2025-09-05T17:40:00Z",
+    "pinCode": "1234"
+  },
+  {
+    "id": "v2",
+    "visitorName": "Maria Garcia",
+    "unitId": "u104",
+    "checkIn": "2025-09-08T10:00:00Z",
+    "checkOut": "2025-09-08T18:30:00Z",
+    "pinCode": "4321"
+  },
+  {
+    "id": "v3",
+    "visitorName": "Tom Baker",
+    "unitId": "u107",
+    "checkIn": "2025-09-09T08:30:00Z",
+    "checkOut": "2025-09-09T19:15:00Z",
+    "pinCode": "1122"
+  },
+  {
+    "id": "v4",
+    "visitorName": "Sarah Mitchell",
+    "unitId": "u103",
+    "checkIn": "2026-08-17T08:05:00Z",
+    "checkOut": null,
+    "pinCode": "5566"
+  },
+  {
+    "id": "v5",
+    "visitorName": "Peter Novak",
+    "unitId": "u106",
+    "checkIn": "2026-08-17T09:30:00Z",
+    "checkOut": null,
+    "pinCode": "7788"
+  }
+]

@@ -1,0 +1,50 @@
+[
+  {
+    "id": "plumbing",
+    "name": "Plumbing",
+    "description": "Pipes, leaks, water pressure and bathroom fixtures.",
+    "lead": "Marco Bianchi"
+  },
+  {
+    "id": "electrical",
+    "name": "Electrical",
+    "description": "Wiring, lighting, sockets and power distribution.",
+    "lead": "Elena Rossi"
+  },
+  {
+    "id": "hvac",
+    "name": "HVAC",
+    "description": "Heating, ventilation and air conditioning.",
+    "lead": "Tom Becker"
+  },
+  {
+    "id": "security",
+    "name": "Security",
+    "description": "Intercoms, gates, cameras and access control.",
+    "lead": "David Chen"
+  },
+  {
+    "id": "cleaning",
+    "name": "Cleaning",
+    "description": "Common areas, waste and pest control.",
+    "lead": "Sara Ali"
+  },
+  {
+    "id": "landscaping",
+    "name": "Landscaping",
+    "description": "Gardens, lawns and outdoor upkeep.",
+    "lead": "Omar Hassan"
+  },
+  {
+    "id": "general-maintenance",
+    "name": "General Maintenance",
+    "description": "Carpentry, painting and general repairs.",
+    "lead": "Lucas Meyer"
+  },
+  {
+    "id": "it",
+    "name": "IT",
+    "description": "Internet, network and smart building systems.",
+    "lead": "Nina Petrov"
+  }
+]

@@ -1,0 +1,98 @@
+[
+  {
+    "month": "2024-10",
+    "rentDue": 4200,
+    "waterElectricity": 250,
+    "totalDue": 4450,
+    "paidAmount": 4450,
+    "dueDate": "2024-10-31"
+  },
+  {
+    "month": "2024-11",
+    "rentDue": 4200,
+    "waterElectricity": 260,
+    "totalDue": 4460,
+    "paidAmount": 4300,
+    "dueDate": "2024-11-30"
+  },
+  {
+    "month": "2024-12",
+    "rentDue": 4200,
+    "waterElectricity": 270,
+    "totalDue": 4470,
+    "paidAmount": 4470,
+    "dueDate": "2024-12-31"
+  },
+  {
+    "month": "2025-01",
+    "rentDue": 4200,
+    "waterElectricity": 280,
+    "totalDue": 4480,
+    "paidAmount": 4100,
+    "dueDate": "2025-01-31"
+  },
+  {
+    "month": "2025-02",
+    "rentDue": 4200,
+    "waterElectricity": 260,
+    "totalDue": 4460,
+    "paidAmount": 4460,
+    "dueDate": "2025-02-28"
+  },
+  {
+    "month": "2025-03",
+    "rentDue": 4200,
+    "waterElectricity": 280,
+    "totalDue": 4480,
+    "paidAmount": 4480,
+    "dueDate": "2025-03-31"
+  },
+  {
+    "month": "2025-04",
+    "rentDue": 4200,
+    "waterElectricity": 290,
+    "totalDue": 4490,
+    "paidAmount": 4350,
+    "dueDate": "2025-04-30"
+  },
+  {
+    "month": "2025-05",
+    "rentDue": 4200,
+    "waterElectricity": 300,
+    "totalDue": 4500,
+    "paidAmount": 4500,
+    "dueDate": "2025-05-31"
+  },
+  {
+    "month": "2025-06",
+    "rentDue": 4200,
+    "waterElectricity": 280,
+    "totalDue": 4480,
+    "paidAmount": 4480,
+    "dueDate": "2025-06-30"
+  },
+  {
+    "month": "2025-07",
+    "rentDue": 4200,
+    "waterElectricity": 260,
+    "totalDue": 4460,
+    "paidAmount": 4460,
+    "dueDate": "2025-07-31"
+  },
+  {
+    "month": "2025-08",
+    "rentDue": 4200,
+    "waterElectricity": 280,
+    "totalDue": 4480,
+    "paidAmount": 4100,
+    "dueDate": "2025-08-31"
+  },
+  {
+    "month": "2025-09",
+    "rentDue": 4200,
+    "waterElectricity": 300,
+    "totalDue": 4500,
+    "paidAmount": 900,
+    "dueDate": "2025-09-30"
+  }
+]

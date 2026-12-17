@@ -1,0 +1,189 @@
+[
+  {
+    "id": "u_admin",
+    "name": "Amina Al-Farsi",
+    "email": "admin@buildingos.app",
+    "salt": "c6492f871c76a2e72bc66cc27e7ed0a8",
+    "passwordHash": "b2ecf3203e966da35f32e8334a806fad6615ee29b9eeebf5a4ba16d32b1bc98fb27b58d14f75eb1a6f19d166a99d04177d78240364f4cbc025e9679903ad6940",
+    "role": "super_admin",
+    "department": null,
+    "passwordEnc": "mX+LoxK3ML+BE94c:7+DEza9K9uj43RIggMbvWg==:rvEQqfON7x4=",
+    "photo": null
+  },
+  {
+    "id": "u_electrical",
+    "name": "Elena Rossi",
+    "email": "electrical@buildingos.app",
+    "salt": "30947ac2432d790071aae4919711d9b9",
+    "passwordHash": "ed096b02fb0eec78ed08398352f02659db1f6bd87df0003b90ff6a7d95c5e9f2737d920d674bc0d76e5a2349393d554a935949f6e8ce12dabeebe9e02991435c",
+    "role": "department_manager",
+    "department": "Electrical",
+    "passwordEnc": "EOOVvinuAh2c3mQl:C/irsX6Vent+E/OfDy653w==:LFxC+jAMf4bFjb7E5Q==",
+    "photo": null
+  },
+  {
+    "id": "u_hvac",
+    "name": "Tom Becker",
+    "email": "hvac@buildingos.app",
+    "salt": "49afe32de21f8f3d9e1b8cc1938729b4",
+    "passwordHash": "5ae70bbbfc0a68dda4a173c9a42af4511c72a81006e821ee9d1834741e71a47d92ccbcac261253f9e6741b8b226f63e43b214e3f526db69691b9ddf9ac4199fc",
+    "role": "department_manager",
+    "department": "HVAC",
+    "passwordEnc": "h7H7j8zYdEbCVSp3:hEKS07fIHV8plRl4aIHQ8w==:s+ycf9yJkQ==",
+    "photo": null
+  },
+  {
+    "id": "u_security",
+    "name": "David Chen",
+    "email": "security@buildingos.app",
+    "salt": "c615c10b1eae4b79438dfd137dbf808f",
+    "passwordHash": "aaffbae6a498c5b9f16c8fcca44a89b788309b66a3eed34cbb58966b5066a945c789f31ed350c422c4a613915ca77e62263bdc31aea87acf4078538517c52bd3",
+    "role": "department_manager",
+    "department": "Security",
+    "passwordEnc": "0chTgToGmO9Fyv89:HZuiVc3SrJb6vxDyAxF3Dw==:s+IfhMBobERSxHI=",
+    "photo": null
+  },
+  {
+    "id": "u_cleaning",
+    "name": "Sara Ali",
+    "email": "cleaning@buildingos.app",
+    "salt": "9d7b9b7d019650291e97aad35db5a24d",
+    "passwordHash": "67cd90e5cedc2188e7ace96678ecde179ca1de4dcd8ced2030c8c41ef782894fab1c64fc041298f9c9aa514f322b2b9833414efc0055641643acab4317854939",
+    "role": "department_manager",
+    "department": "Cleaning",
+    "passwordEnc": "GCjAXyHR0nrJTrzS:skjFaMYJEhkDReSMeSUupQ==:DUcRUfhJ0qSVFS4=",
+    "photo": null
+  },
+  {
+    "id": "u_landscaping",
+    "name": "Omar Hassan",
+    "email": "landscaping@buildingos.app",
+    "salt": "d813ba4e40fbcd6dac248192977b0309",
+    "passwordHash": "fe8113b7c8c50bc9bb4786eb9f3b0a0fe0a30a815a34038ee88d14985d25807d7625b6ae3a9df7520684f0dc54a98aebc444c0600bd7ab55f1b3c2a600ede229",
+    "role": "department_manager",
+    "department": "Landscaping",
+    "passwordEnc": "vWFGp4ISap7EY9pv:KoWE0XFthnnEkRnx7VckIw==:A0Q0Ctq3XGrjTIDV2XI=",
+    "photo": null
+  },
+  {
+    "id": "u_general",
+    "name": "Lucas Meyer",
+    "email": "general@buildingos.app",
+    "salt": "1173d98c0347c6340b0c15808165bf5f",
+    "passwordHash": "5d85e8c80ff536944908e40dc59fa7f750d05fba4e6482d6861c51760a32d67c63dd7c7c8bda0a10924752152b471e81388461bd00739a9c1992875e3069e748",
+    "role": "department_manager",
+    "department": "General Maintenance",
+    "passwordEnc": "nyzGsV4i8CSApBdn:Z4oWRW2qqVdR4TV7X6n+Eg==:29Jm1ZmNdf+1rg==",
+    "photo": null
+  },
+  {
+    "id": "u_it",
+    "name": "Nina Petrov",
+    "email": "it@buildingos.app",
+    "salt": "5114572b8992068391fe9fc557a29b60",
+    "passwordHash": "1dc6d91cca15e20c0b8ad853d261f909baf4f572e38f09b2a1be88eeff1d52e0fb895a66699c617c3d57e7828be50a10f6be114c85f3c57321b65717933924c8",
+    "role": "department_manager",
+    "department": "IT",
+    "passwordEnc": "+HNX5y1CiuF30GJh:imW3x22J9hVqHWwI22nVkg==:T1Au7cY=",
+    "photo": null
+  },
+  {
+    "id": "u_plumbing",
+    "name": "Marco Bianchi",
+    "email": "plumbing@buildingos.app",
+    "salt": "7a4a1f609e70941bc359c53105cd093a",
+    "passwordHash": "fe826b9bff9acb4119dbb4f17c9ebe5b32ddc1e443593ae3e5cc1a66b68758f2182119741b48523b36715de4762ea0bea0021d97d25137f506c7554c1e81d9d9",
+    "role": "department_manager",
+    "department": "Plumbing",
+    "passwordEnc": "hLZ/2Q9svyr3hi66:EvXuQNo16Yiv12Ct8kS+1w==:V+/p874+A8bnYkQ=",
+    "photo": "/uploads/member-2b3f5665.jpg"
+  },
+  {
+    "id": "u_plumbing_worker",
+    "name": "Diego Morales",
+    "email": "plumbing-worker@buildingos.app",
+    "salt": "d0382d322cedda42a3e5c256effa3396",
+    "passwordHash": "8965ce71e8fa038ba59ca4814e09511e2ef050a7e929c37c7a7fc927cb0a2f4ff94771f237b5ca90ebe98683cf019553db386bbbeef29efba6a902ad9fa13c3d",
+    "role": "department_worker",
+    "department": "Plumbing",
+    "passwordEnc": "DFBQkoPeAFKUFaPC:vGOE2pIxvPR+X1OADptsoA==:+G6OjzRpBZ99cvusbzuipvA=",
+    "photo": null
+  },
+  {
+    "id": "u_electrical_worker",
+    "name": "Hannah Kim",
+    "email": "electrical-worker@buildingos.app",
+    "salt": "399503ce59f58a5fb6c2d0cf3003e837",
+    "passwordHash": "4eb20e24a6d2a28ae9c4b768521e9004eb6563883e3330b43374117a35bd8ccac5191276be8d059210dc216a9198e9037c140d87e683abc703bdd4db4a75f351",
+    "role": "department_worker",
+    "department": "Electrical",
+    "passwordEnc": "XYgiDADRUxmvLPnQ:VJDmu25QRaiCKQoSwIcbcg==:rg7Nr/jXb3S/fUQiIxqXa5BWkQ==",
+    "photo": null
+  },
+  {
+    "id": "u_hvac_worker",
+    "name": "Ravi Patel",
+    "email": "hvac-worker@buildingos.app",
+    "salt": "76aa35bacb843ebfdaca01c5e35a784c",
+    "passwordHash": "abdf57553ef3761848a1e91735c8e5a86d746125d963041923cb002a65a35f9309a90c30da79fc5d12518f1bec07f3693b42e494b2a3e916d5ac8dc1f3935279",
+    "role": "department_worker",
+    "department": "HVAC",
+    "passwordEnc": "hF7FKke7Eu8Hkgsg:OeozUFHODfSob3mHlnZUrw==:N2SNFj4B/WmxZn87Lg==",
+    "photo": null
+  },
+  {
+    "id": "u_security_worker",
+    "name": "Tomas Rivera",
+    "email": "security-worker@buildingos.app",
+    "salt": "f9a5dd805b6ddd5c692d8eef73331520",
+    "passwordHash": "b091df782cccea3362797b15ab3f4becaeeca88787d16da55921bc01f5c1739e8b9d86dbc150563e8f6236d10e012a7bd2620df6624447c488cba37214242468",
+    "role": "department_worker",
+    "department": "Security",
+    "passwordEnc": "K+7/GuwdtXxXNu0h:MWTGM1w8S3ZEgFA+N9k31A==:WTiFpaBkZvsZmN+tuHiCGAw=",
+    "photo": null
+  },
+  {
+    "id": "u_cleaning_worker",
+    "name": "Fatima Noor",
+    "email": "cleaning-worker@buildingos.app",
+    "salt": "e4e28bcfa73d2b0ccb9d36a25764632a",
+    "passwordHash": "3a00bd7fc4e4f0d327eb0a70484a8507f3ffa3fa8e96ee01dfe9e95d68d892553ddc2cb79eff5543d15bf6f4874ee9eb679f25bc144f8df0508bca47d283a7fb",
+    "role": "department_worker",
+    "department": "Cleaning",
+    "passwordEnc": "ugccdHBS9Eg5zyvW:1yJdISxlLcGC0BWwT1d9kA==:ZsYsFsX8zPpVfu7QwnYme6c=",
+    "photo": null
+  },
+  {
+    "id": "u_landscaping_worker",
+    "name": "Ethan Brooks",
+    "email": "landscaping-worker@buildingos.app",
+    "salt": "e11aa9e4b7170120f8b607f653d75a68",
+    "passwordHash": "d8050bca33a7ef0e3099a44947908032bfd8394bdab3c6a8e2560dd3cfbe432538e8d95afddd9680d92cb5f5112b90c9a79956cdbeb360e85b92891172af4b80",
+    "role": "department_worker",
+    "department": "Landscaping",
+    "passwordEnc": "iyp33z/8hEuWEOM9:e+7VF+94o/pindPMcMgckQ==:4jhYGr0WCXxI/vIBjoUiT+mw9M8=",
+    "photo": null
+  },
+  {
+    "id": "u_general_worker",
+    "name": "Mia Johnson",
+    "email": "general-worker@buildingos.app",
+    "salt": "efcbd7050b809c636616b2880059c441",
+    "passwordHash": "363db7081ef0831b71844e8f25e20089e04be78ce50923265446d1eb51e163fc68652dc3ab6c16cd127ff76f1ad169466f9d2e034c08b9bf58c7e3773e668e87",
+    "role": "department_worker",
+    "department": "General Maintenance",
+    "passwordEnc": "JbVWFAfrCjJTrJTd:6D8q3wAKkJgr0nzhJt29Vw==:5+plzlmCtsz5YdLbUIp/RUzXxy6Kai6xejZP",
+    "photo": null
+  },
+  {
+    "id": "u_it_worker",
+    "name": "Yuki Tanaka",
+    "email": "it-worker@buildingos.app",
+    "salt": "ad5078f342813f0e0900203e62f2f795",
+    "passwordHash": "1e98a7284afb08cf6f17e274823198779fee7311f1d351aaffbbbf4246c90e2cbb3f2823b0ecfa9c23a1f322eb6761137e45df74ffbe4ef5fc6572a3de5be911",
+    "role": "department_worker",
+    "department": "IT",
+    "passwordEnc": "qCZD3+OcciIZfqqb:u8DFva1asrBhpqKz8tRHpg==:DSLgx4hCJOjVtxg=",
+    "photo": null
+  }
+]

@@ -1,0 +1,50 @@
+[
+  {
+    "id": "insp1",
+    "department": "Plumbing",
+    "title": "Monthly riser pressure check",
+    "category": "Plumbing",
+    "date": "2026-08-14T09:00:00.000Z",
+    "inspector": "Diego Morales",
+    "outcome": "passed",
+    "findings": "Checked all 3 risers and the roof tank feed. Pressure steady at 3.2 bar, no leaks found at any valve.",
+    "createdById": "u_plumbing_worker",
+    "createdAt": "2026-08-14T09:20:00.000Z"
+  },
+  {
+    "id": "insp2",
+    "department": "Electrical",
+    "title": "Panel board thermal scan",
+    "category": "Electrical",
+    "date": "2026-08-12T14:00:00.000Z",
+    "inspector": "Hannah Kim",
+    "outcome": "needs_attention",
+    "findings": "Main switchboard breaker 6 runs warm (58°C) under load. Recommend torque check and thermal re-scan within 2 weeks.",
+    "createdById": "u_electrical_worker",
+    "createdAt": "2026-08-12T14:30:00.000Z"
+  },
+  {
+    "id": "insp3",
+    "department": "Security",
+    "title": "Fire extinguisher audit - floor 2",
+    "category": "Fire safety",
+    "date": "2026-08-10T10:00:00.000Z",
+    "inspector": "Tomas Rivera",
+    "outcome": "passed",
+    "findings": "All 8 extinguishers on floor 2 in date, seals intact, pressure in the green zone. Exits unobstructed.",
+    "createdById": "u_security_worker",
+    "createdAt": "2026-08-10T10:25:00.000Z"
+  },
+  {
+    "id": "insp4",
+    "department": "HVAC",
+    "title": "Roof chiller filter service",
+    "category": "HVAC",
+    "date": "2026-08-08T08:30:00.000Z",
+    "inspector": "Ravi Patel",
+    "outcome": "passed",
+    "findings": "Cleaned condenser coils and replaced both return-air filters. Compressor draw normal, no refrigerant loss detected.",
+    "createdById": "u_hvac_worker",
+    "createdAt": "2026-08-08T09:10:00.000Z"
+  }
+]
